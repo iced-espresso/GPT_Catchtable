@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "캐치테이블 예약 도우미",
+  "version": "1.2.0",
+  "description": "예약 오픈에 맞춰 한 탭에서 희망 날짜와 시간대를 선택합니다.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "캐치테이블 예약 도우미" },
+  "content_scripts": [
+    {
+      "matches": ["https://app.catchtable.co.kr/*"],
+      "js": ["route.js", "clock.js", "dom.js", "helper.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

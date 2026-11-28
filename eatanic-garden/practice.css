@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f6f5ed;
+  color: #202f29;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 490px;
+  background: #fffefb;
+  border: 1px solid #d9dece;
+  border-radius: 12px;
+  margin: 5vh auto;
+  padding: 26px;
+}
+.tag {
+  font-size: 13px;
+  color: #486951;
+}
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  padding: 7px 12px;
+  border: 1px solid #c2ccc2;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.4;
+}
+button[aria-pressed='true'],
+button[aria-selected='true'] {
+  background: #285a47;
+  color: white;
+}
+section {
+  margin-top: 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+.grid button {
+  padding: 4px 2px;
+}
+h3 {
+  margin: 8px 0;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.options {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0;
+}
